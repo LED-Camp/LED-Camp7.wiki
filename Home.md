@@ -5,8 +5,8 @@
 (なんかこのはじめに的な部分書くのむずいですね！まあいったん保留です。)
 ## 目次
 1. [ディレクトリ構成](https://github.com/LED-Camp/LED-Camp7/wiki/DirectoryStructure)
-2. [各ファイルの概要](https://github.com/LED-Camp/LED-Camp7/wiki/src/LibraryOverview.md)
-3. [処理のタイミングや流れ](https://github.com/LED-Camp/LED-Camp7/wiki/src/Sequence.md)
-4. [Astah生成コードの概要と関連性](https://github.com/LED-Camp/LED-Camp7/wiki/src/AboutAstahCode.md)
+2. [各ファイルの概要](https://github.com/LED-Camp/LED-Camp7/wiki/LibraryOverview)
+3. [処理のタイミングや流れ](https://github.com/LED-Camp/LED-Camp7/wiki/Sequence)
+4. [Astah生成コードの概要と関連性](https://github.com/LED-Camp/LED-Camp7/wiki/AboutAstahCode)
 
 ![](./img/top_image_LEDCamp7.jpg)

@@ -9,4 +9,4 @@
 3. [処理のタイミングや流れ](https://github.com/LED-Camp/LED-Camp7/wiki/src/Sequence.md)
 4. [Astah生成コードの概要と関連性](https://github.com/LED-Camp/LED-Camp7/wiki/src/AboutAstahCode.md)
 
-![](./img/top_image.png)
+![](./img/top_image_LEDCamp7.jpg)

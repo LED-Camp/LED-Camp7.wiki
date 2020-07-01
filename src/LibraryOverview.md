@@ -25,3 +25,20 @@
 |Makefile|ビルドスクリプト|
 |UserDefine.h|筐体固有のセンサの入力値やモータの出力誤差を修正するためのもの|
 |bh1745nuc_reg.h|カラーセンサに搭載されているレジスタのアドレス定義?|
+
+## 依存関係
+
+```tree
+main
+├ Controller
+│   ├ ColorSensor
+│   │   └ bh1745nuc
+│   ├ LineSensor
+│   ├ Position
+│   ├ RangingSensor
+│   └ TwinWheelDriver
+│        └ Motor
+├ Event
+└ LEDTank
+
+```

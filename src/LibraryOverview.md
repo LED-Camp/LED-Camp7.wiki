@@ -1,4 +1,26 @@
 # API概要
+## 依存関係
+
+```tree
+main
+├ Controller
+│   ├ ColorSensor
+│   │   └ bh1745nuc
+│   ├ LineSensor
+│   ├ Position
+│   ├ RangingSensor
+│   └ TwinWheelDriver
+│        └ Motor
+├ Event
+│   └ Controller
+│          ├ ...
+│           ...
+└ LEDTank
+     └ Controller
+           ├ ...
+            ...
+```
+
 ## プログラムとその簡単な説明
 以下のプログラムに付随する.hは変数や関数が定義されているだけなので説明は割愛します。
 - .cpp/.cファイル
@@ -25,20 +47,3 @@
 |Makefile|ビルドスクリプト|
 |UserDefine.h|筐体固有のセンサの入力値やモータの出力誤差を修正するためのもの|
 |bh1745nuc_reg.h|カラーセンサに搭載されているレジスタのアドレス定義?|
-
-## 依存関係
-
-```tree
-main
-├ Controller
-│   ├ ColorSensor
-│   │   └ bh1745nuc
-│   ├ LineSensor
-│   ├ Position
-│   ├ RangingSensor
-│   └ TwinWheelDriver
-│        └ Motor
-├ Event
-└ LEDTank
-
-```

@@ -9,17 +9,17 @@ partition Running {
     repeat
         :Wait a cycle;
         :[LED-Tank] Execute the pre-task of state;
-        :(child) Check current state]
-        :(child) Do something by using Controller]
+        #pink:(child) Check current state]
+        #pink:(child) Do something by using Controller]
         :[Event] Handle events;
-        :(child) Read some sensor value by using Controller]
-        :(child) Detect events]
-        :(child) Set event flag]
+        #pink:(child) Read some sensor value by using Controller]
+        #pink:(child) Detect events]
+        #pink:(child) Set event flag]
         :[LED-Tank] Execute the main-task of state;
-        :(child) Check current state]
-        :(child) Check current event]
-        :(child) Set state of next cycle]
-        :(child) Do something by using Controller]
+        #pink:(child) Check current state]
+        #pink:(child) Check current event]
+        #pink:(child) Set state of next cycle]
+        #pink:(child) Do something by using Controller]
     repeat while (Detect 'Q' key is input) is (No)
 }
 partition Termination { 

@@ -1,15 +1,31 @@
 @startuml
-
-actor Main
-participant "LED-Tank" as ledtank
-participant "Event" as event
-participant "Controller" as controller
-
-Main -> controller: getInstance()
-controller -> controller: Create Instance
-controller -> Main: instance
-Main -> ledtank: new(controller)
-Main -> event: new(controller)
-
-
+start 
+partition Initialization {
+    :Get Instance of Controller;
+    :Initialize LED-Tank Module;
+    :Initialize Event Module;
+}
+partition Running {
+    repeat
+        :Wait a cycle;
+        :[LED-Tank] Execute the pre-task of state;
+        :(child) Check current state]
+        :(child) Do something by using Controller]
+        :[Event] Handle events;
+        :(child) Read some sensor value by using Controller]
+        :(child) Detect events]
+        :(child) Set event flag]
+        :[LED-Tank] Execute the main-task of state;
+        :(child) Check current state]
+        :(child) Check current event]
+        :(child) Set state of next cycle]
+        :(child) Do something by using Controller]
+    repeat while (Detect 'Q' key is input) is (No)
+}
+partition Termination { 
+    :Delete LED-Tank Module;
+    :Delete Event Module;
+}
+stop
 @enduml
+

@@ -1,3 +1,5 @@
+[<- 1. ディレクトリ構造](https://github.com/LED-Camp/LED-Camp7/wiki/DirectoryStructure)&emsp;
+[3. 処理のタイミングや流れ ->](https://github.com/LED-Camp/LED-Camp7/wiki/Sequence)
 # API概要
 ## 依存関係
 

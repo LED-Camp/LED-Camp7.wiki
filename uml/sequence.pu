@@ -1,0 +1,15 @@
+@startuml
+
+actor Main
+participant "LED-Tank" as ledtank
+participant "Event" as event
+participant "Controller" as controller
+
+Main -> controller: getInstance()
+controller -> controller: Create Instance
+controller -> Main: instance
+Main -> ledtank: new(controller)
+Main -> event: new(controller)
+
+
+@enduml

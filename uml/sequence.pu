@@ -8,18 +8,22 @@ partition Initialization {
 partition Main_loop {
     repeat
         :1サイクル分待機する;
-        :[LED-Tank] 状態ごとに定義された準備処理を実行する;
+        :[LED-Tank] 状態ごとに定義されたメイン処理を実行する;
         #pink:(子処理) 現在の状態を確認する]
         #pink:(子処理) Controllerを使って状態ごとの処理をする]
         :[Event] Event関連の処理を実行する;
         #pink:(子処理) Controllerを使って各種センサの値を読み取る]
         #pink:(子処理) センサの値からイベントを検知]
-        #pink:(子処理) 検知したイベントのフラグを立てる]
-        :[LED-Tank] その状態のメイン処理を実行する;
+        #pink:(子処理) イベントを検知したらイベントフラグを立てる]
+        :[LED-Tank] その状態の更新処理を実行する;
         #pink:(子処理) 現在の状態を確認する]
-        #pink:(子処理) 現在のイベントを確認する]
-        #pink:(子処理) Controllerを使って状態ごとの処理を行う]
-        #pink:(子処理) イベントフラグから次のサイクルの状態へ更新する]
+        #pink:(子処理) 現在のイベントフラグを確認する]
+        if (イベントの発生を検知) then (yes)
+            #pink:(子処理) 状態の更新を行う]
+            #pink:(子処理) 前の状態の退場動作を行う]
+            #pink:(子処理) 更新後の状態の入場動作を行う]
+        else (no)
+        endif
     repeat while ('Q'キーが押されたかどうか) is (No)
 }
 partition Termination { 

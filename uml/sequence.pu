@@ -1,30 +1,29 @@
 @startuml
 start 
 partition Initialization {
-    :Get Instance of Controller;
-    :Initialize LED-Tank Module;
-    :Initialize Event Module;
+    :Controllerのインスタンスを生成する;
+    :LED-Tankのインスタンスを生成する;
+    :Eventのインスタンスを生成する;
 }
-partition Running {
+partition Main_loop {
     repeat
-        :Wait a cycle;
-        :[LED-Tank] Execute the pre-task of state;
-        #pink:(child) Check current state]
-        #pink:(child) Do something by using Controller]
-        :[Event] Handle events;
-        #pink:(child) Read some sensor value by using Controller]
-        #pink:(child) Detect events]
-        #pink:(child) Set event flag]
-        :[LED-Tank] Execute the main-task of state;
-        #pink:(child) Check current state]
-        #pink:(child) Check current event]
-        #pink:(child) Set state of next cycle]
-        #pink:(child) Do something by using Controller]
-    repeat while (Detect 'Q' key is input) is (No)
+        :1サイクル分待機する;
+        :[LED-Tank] 状態ごとに定義された準備処理を実行する;
+        #pink:(子処理) 現在の状態を確認する]
+        #pink:(子処理) Controllerを使って状態ごとの処理をする]
+        :[Event] Event関連の処理を実行する;
+        #pink:(子処理) Controllerを使って各種センサの値を読み取る]
+        #pink:(子処理) センサの値からイベントを検知]
+        #pink:(子処理) 検知したイベントのフラグを立てる]
+        :[LED-Tank] その状態のメイン処理を実行する;
+        #pink:(子処理) 現在の状態を確認する]
+        #pink:(子処理) 現在のイベントを確認する]
+        #pink:(子処理) Controllerを使って状態ごとの処理を行う]
+        #pink:(子処理) イベントフラグから次のサイクルの状態へ更新する]
+    repeat while ('Q'キーが押されたかどうか) is (No)
 }
 partition Termination { 
-    :Delete LED-Tank Module;
-    :Delete Event Module;
+    :メモリ解放;
 }
 stop
 @enduml

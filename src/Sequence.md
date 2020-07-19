@@ -1,6 +1,7 @@
-[<- 2. API概要](https://github.com/LED-Camp/LED-Camp7/wiki/LibraryOverview)&emsp;
-[4. Astah生成コードの概要と関連性 ->](https://github.com/LED-Camp/LED-Camp7/wiki/AboutAstahCode)
+[<- 3. API概要](https://github.com/LED-Camp/LED-Camp7/wiki/LibraryOverview)&emsp;
+[5. Astah生成コードの概要と関連性 ->](https://github.com/LED-Camp/LED-Camp7/wiki/AboutAstahCode)
 ## 処理の流れ
+ここではプログラムの実行から終了までの処理の流れを記述しています。
 LED-Tankは大別すると「初期化パート」, 「メインループ」, 「終了パート」の3つに別れています。
 ### 初期化パート
 その名の通り、動作に必要なモジュールの初期化処理を行います。

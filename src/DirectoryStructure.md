@@ -1,6 +1,6 @@
-[<- Home](https://github.com/LED-Camp/LED-Camp7/wiki/Home)&emsp;
-[2. API概要 ->](https://github.com/LED-Camp/LED-Camp7/wiki/LibraryOverview)
-# ディレクトリ構造
+[<- 1.ハードウェア構成](https://github.com/LED-Camp/LED-Camp7/wiki/Specification)&emsp;
+[3. API概要 ->](https://github.com/LED-Camp/LED-Camp7/wiki/LibraryOverview)
+# LED-Tank内のディレクトリ構造
 ```tree
 LED-Camp7/
       ├ code/

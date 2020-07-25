@@ -1,5 +1,5 @@
 [<- Home](https://github.com/LED-Camp/LED-Camp7/wiki/Home)&emsp;
-[2. ディレクトリ構成 ->](https://github.com/LED-Camp/LED-Camp7/wiki/Home)
+[2. ディレクトリ構成 ->](https://github.com/LED-Camp/LED-Camp7/wiki/DirectoryStructure)
 # ハードウェア構成
 ## RaspberryPi
 RaspberryPi3 Model B
